@@ -508,4 +508,14 @@ This project is open source. Feel free to use, modify, and distribute.
 
 ---
 
+---
 
+## 👨‍💻 Maintainer
+
+Maintained by **rakhuchavan34**
+
+GitHub Profile: https://github.com/rakhuchavan34
+
+## ⭐ Project
+
+AI-Based Real-Time Mock Interview System
